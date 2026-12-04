@@ -23,7 +23,7 @@ I'm currently strengthening my frontend and database skills while exploring the 
 | Project | My work |
 | :--- | :--- |
 | **[CampusFlow](https://github.com/MaryJane-09/CampusFlow)**<br><sub>Python · JSON · unittest</sub> | Two-person campus support ticket system. Implemented ticket creation, assignment, workflow and priority queues; used AI for debugging and some tests. |
-| **[ASCII Art Web](https://github.com/MaryJane-09/ascii-art-web)**<br><sub>Go · HTML · CSS</sub> | Implemented the Go backend, including text conversion, HTTP handlers, themes and export. The frontend was developed with AI assistance and my direction. |
+| **[ASCII Art Web](https://github.com/MaryJane-09/ascii-art-web)**<br><sub>Go · HTML · CSS</sub> | Implemented the Go backend, including text conversion, HTTP handlers, themes and export. The frontend was developed with AI assistance and my direction. [Live demo](https://ascii-art-web-ufzy.onrender.com/ascii-art). |
 | **[Python Reloaded](https://github.com/MaryJane-09/python-reloaded)**<br><sub>Python</sub> | Independently implemented modular text transformations and file processing, with debugging support. |
 | **[Go Reloaded](https://github.com/MaryJane-09/go-reloaded)**<br><sub>Go</sub> | Independently implemented a text-processing utility covering case, numeric conversion, punctuation and quotation formatting. |
 | **[Runtime Riches](https://github.com/MaryJane-09/runtime-riches)**<br><sub>Go</sub> | Collaboratively developed an interactive command-line quiz game in a two-person team. |
