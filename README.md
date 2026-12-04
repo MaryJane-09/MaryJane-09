@@ -1,113 +1,101 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,100:5B5BFF&text=MaryJane%20Dev%20💻&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20In%20Progress&descAlignY=58"/>
+# MaryJane
 
-<br>
+**Full-Stack Software Developer in Training · Software Engineering Fellow**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=750&lines=Go+Backend+Engineer+⚡;Building+Scalable+APIs+🚀;01Edu+Software+Engineering+Student;Clean+Code+%7C+System+Thinking+%7C+Growth"/>
+Building web applications, reliable backend systems, and practical software that solves real problems.
 
 </div>
 
 ---
 
-# 🧠 About Me
+## About Me
 
-```yaml
-role: Backend Developer (In Progress)
+I'm a software engineering fellow at Learn2Earn, developing my skills through hands-on projects, collaborative programming, and continuous learning.
 
-focus:
-  - Scalable backend systems
-  - REST APIs using Go
-  - System design fundamentals
+My interests include full-stack web development, API design, relational databases, software testing, and system architecture. I enjoy understanding how the different layers of an application fit together, from the user interface to the database.
 
-mindset: "Build clean. Think deeply. Improve constantly."
-````
+I'm also building a foundation in AI engineering as a longer-term learning goal.
 
----
+## Technical Toolkit
 
-# ⚙️ Tech Stack
+| Area | Technologies |
+|---|---|
+| Languages | Python, Go, JavaScript, SQL |
+| Frontend | React, HTML, CSS, Vite |
+| Backend | FastAPI, Go HTTP services, REST APIs |
+| Databases | PostgreSQL, Supabase |
+| Testing | unittest, pytest, Go testing, GitHub Actions |
+| Development tools | Git, GitHub, Linux, VS Code |
 
-<div align="center">
+## Featured Projects
 
-<img src="https://skillicons.dev/icons?i=go,git,github,linux,vscode"/>
+### [Noxorbit](https://github.com/MaryJane-09/noxorbit)
 
-</div>
+An intelligent collaborative workspace designed to bring projects, tasks, and team collaboration together.
 
----
+- Workspace and project management
+- Authentication and authorization
+- Task management and notifications
+- Responsive user interface
+- Currently in active development
 
-# 📊 Skill Progress
+**Stack:** React · Go · PostgreSQL · Supabase
 
-```
-Go Backend Development     ██████████░░░░░░░  70%
-REST API Design            █████████░░░░░░░░  60%
-System Design Basics       ████████░░░░░░░░░  50%
-Concurrency (Goroutines)   ████████░░░░░░░░░  55%
-Problem Solving            ██████████░░░░░░░  70%
-Linux & CLI Tools          █████████░░░░░░░░  60%
-```
+### [HUNGR](https://github.com/MaryJane-09/HUNGR)
 
----
+A student food-budget planning prototype with database-backed meal plans, server-side budget validation, and optional AI integration.
 
+**Stack:** Python · FastAPI · JavaScript · PostgreSQL · pytest
 
-# 🧭 Current Focus
+### [CampusFlow](https://github.com/MaryJane-09/CampusFlow)
 
-* Backend systems with Go
-* API design improvement
-* System architecture thinking
-* Clean scalable code
-* Debugging real-world problems
+A collaborative technical support ticket management system for educational environments.
 
----
+My contributions include ticket creation, assignment, workflow management, priority queues, and software testing.
 
-# 🌱 Growth Path
+**Stack:** Python · JSON · unittest
 
-* 01Edu Software Engineering Program
-* Open-source contributions
-* Reading production-level Go codebases
-* Daily problem-solving practice
+### [ASCII Art Web](https://github.com/MaryJane-09/ascii-art-web)
 
----
+A web application that transforms text into ASCII art, featuring selectable banners, theme preferences, and text export.
 
-# 📈 GitHub Analytics
+**Stack:** Go · HTML · CSS · HTTP
 
-<div align="center">
+### [Python Reloaded](https://github.com/MaryJane-09/python-reloaded)
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=MaryJane-09&theme=tokyonight&hide_border=true"/>
+A modular text-processing application that handles case transformation, numeric conversion, punctuation, and quotation formatting.
 
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=MaryJane-09&theme=tokyo-night&hide_border=true"/>
+**Stack:** Python
 
-</div>
+### [Learn2Earn Inventory System](https://github.com/MaryJane-09/my-cool-text-editing-tool/blob/main/learn2earn_inventory.py)
 
----
+A command-line resource management application for managing inventory and borrowing activity.
 
-# 📬 Connect With Me
+**Stack:** Python
 
-<div align="center">
+## Other Work
 
-<a href="mailto:nzekwechinaza0613@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+- [Runtime Riches](https://github.com/MaryJane-09/runtime-riches) — Interactive Go quiz-game prototype.
+- [The Codecrafters](https://github.com/MaryJane-09/the-codecrafters) — Collaborative programming challenges involving CLI tools, file pipelines, and string transformations.
+- [AI Engineering Journey](https://github.com/MaryJane-09/ai-engineering-journey) — Structured AI engineering studies and documented learning progress.
 
-<a href="https://github.com/MaryJane-09">
-  <img src="https://skillicons.dev/icons?i=github"/>
-</a>
+## Currently Learning
 
-</div>
+- Full-stack application architecture
+- Database design and application security
+- Automated testing and software reliability
+- Python and algorithmic problem-solving
+- AI engineering fundamentals
 
----
+## Open To
 
-# 📌 Currently Open To
-
-* Learning opportunities
-* Backend collaborations
-* Open-source contributions
+- Software development internships
+- Collaborative software engineering projects
+- Open-source contributions
+- Professional learning opportunities
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,100:5B5BFF"/>
-
-</div>
-
+**Build clean. Think deeply. Improve constantly.**
