@@ -1,13 +1,7 @@
 <div align="center">
-
-<img width="100%" alt="MaryJane — purple and navy portfolio banner" src="https://capsule-render.vercel.app/api?type=waving&amp;height=170&amp;color=0:101827,100:6547A5&amp;text=MaryJane&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=42" />
-
-### Full-Stack Software Developer in Training
-
-Software Engineering Fellow at Learn2Earn
-
-Building thoughtful web applications, reliable APIs, and practical software.
-
+  <img width="100%" alt="MaryJane — developer portfolio" src="https://capsule-render.vercel.app/api?type=waving&amp;height=115&amp;color=0:101827,100:6547A5&amp;text=MaryJane&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=43" />
+  <p><strong>Full-Stack Development · Software Engineering Fellow</strong><br />
+  Python · Go · React · PostgreSQL</p>
 </div>
 
 ## About me
