@@ -1,8 +1,4 @@
-<div align="center">
-  <img width="100%" alt="MaryJane — developer portfolio" src="https://capsule-render.vercel.app/api?type=waving&amp;height=115&amp;color=0:101827,100:6547A5&amp;text=MaryJane&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=43" />
-  <p><strong>Full-Stack Development · Software Engineering Fellow</strong><br />
-  Python · Go · React · PostgreSQL</p>
-</div>
+<img width="100%" src="./assets/profile-header.svg" alt="MaryJane — Full-Stack Developer, Software Engineering Fellow at Learn2Earn" />
 
 ## About me
 
@@ -43,7 +39,5 @@ I'm a software engineering fellow with hands-on experience building web applicat
 <div align="center">
 
 **Build clean. Think deeply. Improve constantly.**
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=75&amp;section=footer&amp;color=0:101827,100:6547A5" />
 
 </div>
