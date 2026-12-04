@@ -44,14 +44,6 @@ I'm a software engineering fellow with hands-on experience building web applicat
 - Automated testing, software reliability, and Python problem-solving
 - [AI Engineering Journey](https://github.com/MaryJane-09/ai-engineering-journey) — my structured learning record
 
-## GitHub activity
-
-<div align="center">
-
-<img width="92%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=MaryJane-09&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" />
-
-</div>
-
 ---
 
 <div align="center">
