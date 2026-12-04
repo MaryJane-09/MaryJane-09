@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title desc">
+  <title id="title">MaryJane — Full-Stack Developer</title>
+  <desc id="desc">Software Engineering Fellow at Learn2Earn. Purple and midnight developer portfolio header.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#141522"/><stop offset="1" stop-color="#2B2042"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#8C75CF"/><stop offset="1" stop-color="#C0AFE9"/></linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="188" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="190" fill="url(#bg)"/>
+    <g fill="none" stroke="#A98CE2" stroke-width="1.25" opacity=".17">
+      <circle cx="882" cy="95" r="100"/><circle cx="882" cy="95" r="125"/><circle cx="882" cy="95" r="150"/>
+      <path d="M760 95H960M882 0V190"/>
+    </g>
+    <g fill="none" stroke="#C2AAFA" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" opacity=".85">
+      <path d="m847 74-21 21 21 21m70-42 21 21-21 21m-24-45-22 49"/>
+    </g>
+    <rect x="34" y="33" width="4" height="125" rx="2" fill="url(#accent)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="56" y="47" fill="#C0AFE9" font-size="14" font-weight="700" letter-spacing="2">DEVELOPER PORTFOLIO</text>
+      <text x="53" y="103" fill="#F5F2FC" font-size="49" font-weight="700" letter-spacing="-1.5">MaryJane</text>
+      <text x="56" y="139" fill="#E2DCF2" font-size="23" font-weight="600">Full-Stack Developer</text>
+      <text x="56" y="164" fill="#B8B3C9" font-size="16">Software Engineering Fellow · Learn2Earn</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="958" height="188" rx="14" fill="none" stroke="#514165" stroke-width="1.5"/>
+</svg>
