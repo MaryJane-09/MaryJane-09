@@ -2,11 +2,9 @@
 
 ## About me
 
-I'm a software engineering fellow at Learn2Earn, building a foundation in full-stack development with a particular interest in backend programming. I enjoy solving problems with Python and Go, developing practical applications, and learning through collaboration.
+I'm a software engineering fellow at Learn2Earn, building practical applications with Go and Python. I enjoy backend development, solving problems through code, and collaborating on projects. I'm expanding my full-stack skills across frontend development, databases, and application design.
 
-I'm currently strengthening my frontend and database skills while exploring the foundations of AI engineering.
-
-**Open to full-stack software development internships and collaborative projects.**
+**Open to software engineering internships and collaborative projects.**
 
 ## Technical toolkit
 
@@ -22,10 +20,11 @@ I'm currently strengthening my frontend and database skills while exploring the 
 
 | Project | My work |
 | :--- | :--- |
-| **[CampusFlow](https://github.com/MaryJane-09/CampusFlow)**<br><sub>Python · JSON · unittest</sub> | Two-person campus support ticket system. Implemented ticket creation, assignment, workflow and priority queues; used AI for debugging and some tests. |
+| **[Stockra](https://github.com/MaryJane-09/StockTrack)**<br><sub>Go · PostgreSQL · pgx · HTML · CSS · JavaScript</sub> | Inventory management application for schools and organisations. The project includes inventory tracking, student records, borrowing and returns, stock adjustments, dashboard summaries, and admin/staff permissions. Built with a Go HTTP backend and PostgreSQL. |
 | **[ASCII Art Web](https://github.com/MaryJane-09/ascii-art-web)**<br><sub>Go · HTML · CSS</sub> | Implemented the Go backend, including text conversion, HTTP handlers, themes and export. The frontend was developed with AI assistance and my direction. [Live demo](https://ascii-art-web-ufzy.onrender.com/ascii-art). |
-| **[Python Reloaded](https://github.com/MaryJane-09/python-reloaded)**<br><sub>Python</sub> | Independently implemented modular text transformations and file processing, with debugging support. |
+| **[CampusFlow](https://github.com/MaryJane-09/CampusFlow)**<br><sub>Python · JSON · unittest</sub> | Two-person campus support ticket system. Implemented ticket creation, assignment, workflow and priority queues; used AI for debugging and some tests. |
 | **[Go Reloaded](https://github.com/MaryJane-09/go-reloaded)**<br><sub>Go</sub> | Independently implemented a text-processing utility covering case, numeric conversion, punctuation and quotation formatting. |
+| **[Python Reloaded](https://github.com/MaryJane-09/python-reloaded)**<br><sub>Python</sub> | Independently implemented modular text transformations and file processing, with debugging support. |
 | **[Runtime Riches](https://github.com/MaryJane-09/runtime-riches)**<br><sub>Go</sub> | Collaboratively developed an interactive command-line quiz game in a two-person team. |
 | **[My Cool Text Editing Tool](https://github.com/MaryJane-09/my-cool-text-editing-tool)**<br><sub>Go</sub> | Individual class project implementing interactive text operations and input validation, with peer support. |
 
